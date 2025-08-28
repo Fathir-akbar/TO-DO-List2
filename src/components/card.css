@@ -1,0 +1,60 @@
+.card-container {
+  background: #f3f4f6;
+  border-radius: 10px;
+  padding: 18px 16px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-title {
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-bottom: 4px;
+}
+
+.card-desc {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 2px;
+}
+
+.card-status {
+  font-size: 0.95rem;
+  color: #2563eb;
+  font-weight: 500;
+}
+
+.card-actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+}
+
+button {
+  font-size: 1rem;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button[variant="warning"], .btn-edit {
+  background: #facc15;
+  color: #333;
+}
+
+button[variant="warning"]:hover, .btn-edit:hover {
+  background: #eab308;
+}
+
+button[variant="danger"], .btn-hapus {
+  background: #ef4444;
+  color: #fff;
+}
+
+button[variant="danger"]:hover, .btn-hapus:hover {
+  background: #dc2626;
+}
